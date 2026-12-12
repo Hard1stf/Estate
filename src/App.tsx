@@ -1,9 +1,9 @@
-import Navbar from './components/navbar';
+import Navbar from "./components/Navbar";
 
 const App = () => {
   return (
     <>
-      <Navbar />
+    <Navbar />
     </>
   );
 };
