@@ -19,7 +19,7 @@ const Navbar = () => {
       {/* desktop menu */}
       <nav className={`fixed z-50 flex items-center justify-between left-1/2 -translate-x-1/2 transition-all duration-500 p-4 ${scroll ? "lg:w-5xl w-[calc(100vw-14px)] bg-white/60 backdrop-blur-2xl rounded-full mt-4 pl-6 shadow" : "md:px-16 lg:px-24 xl:px-32 w-full"}`}>
         <a href="#">
-          <img src="/lotus-logo-horizontal.svg" alt="logo" className={`transition-all duration-500 ${scroll ? "invert opacity-80" : ""}`}/>
+          <img src="/lotus-logo-horizontal.svg" alt="logo" className="transition-all duration-500"/>
         </a>
 
         <div className="hidden md:flex items-center gap-6 md:gap-10 text-sm">
