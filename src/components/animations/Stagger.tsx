@@ -26,8 +26,8 @@ interface StaggerItemProps {
 const directionOffset = {
   up: { x: 0, y: 30 },
   down: { x: 0, y: -30 },
-  right: { x: 30, y: 0 },
-  left: { x: -30, y: 0 },
+  right: { x: -30, y: 0 },
+  left: { x: 30, y: 0 },
 };
 
 // Parent Animation variants
@@ -150,4 +150,3 @@ export const StaggerItem = ({
  *      staggered sequence according to `staggerChildren`; with reduced motion,
  *      both stagger timing values are 0 so items appear immediately.
  */
- 

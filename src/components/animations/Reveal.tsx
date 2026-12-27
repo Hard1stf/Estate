@@ -57,8 +57,8 @@ const Reveal = ({
         whileInView={{ opacity: 1, x: 0, y: 0 }}
         viewport={{ once, amount }}
         transition={{
-          duration: shouldReducedMotion ? 0 : duration,
-          delay: shouldReducedMotion ? 0 : delay,
+          duration: disableAnimation ? 0 : duration,
+          delay: disableAnimation ? 0 : delay,
           ease: [0.22, 1, 0.36, 1],
         }}
         className={className}
